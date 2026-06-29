@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Cainb\\\\Documents\\\\Website\\\\KJ Compliance\" -Recurse -Force)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "Bash(ls -la \"/c/Users/Cainb/Documents/Website\" 2>&1)",
+      "Bash(find \"/c/Users/Cainb/Desktop\" -maxdepth 2 -type f \\\\\\( -name \"*.html\" -o -name \"*.css\" -o -name \"*.js\" \\\\\\) 2>/dev/null | head -20)",
+      "Bash(find \"/c/Users/Cainb/Documents\" -maxdepth 3 -type f \\\\\\( -name \"*.html\" -o -name \"index.*\" \\\\\\) 2>/dev/null | grep -v \"\\\\.claude\")",
+      "WebFetch(domain:kjcompliance.co.uk)"
+    ]
+  }
+}
